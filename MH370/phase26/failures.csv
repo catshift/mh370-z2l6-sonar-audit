@@ -1,0 +1,6 @@
+delta,fail,message
+702,ValueError,min() iterable argument is empty
+1019,ValueError,No aggregate during predicted pass
+1147,ValueError,min() iterable argument is empty
+1150,ValueError,min() iterable argument is empty
+2363,ValueError,min() iterable argument is empty

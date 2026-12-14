@@ -1,0 +1,8 @@
+name,source,sha256,match,m,n,min,max
+S32_33,https://www.gmrt.org/services/GridServer?west=94.324&east=96.524&south=-33.0&north=-32.0&format=geotiff&resolution=med&layer=topo,78e63125a2680437331d031055f25fba7efa715e8a5395a3a3163c22dc5d6984,True,543,1005,-5531.6147,-678.7004
+S33_34,https://www.gmrt.org/services/GridServer?west=93.278&east=95.478&south=-34.0&north=-33.0&format=geotiff&resolution=med&layer=topo,c9f34e27242490f25e95e3dad2c1bf6c00aa7c11f6e3c8c6e1d70710b82fe6a1,True,549,1004,-4954.2334,-3210.6482
+S34_35,https://www.gmrt.org/services/GridServer?west=92.14&east=94.34&south=-35.0&north=-34.0&format=geotiff&resolution=med&layer=topo,71753f5288ff7daf96f09f9eec26b42d8faeefab1196fc757de165e0934d9866,True,554,1005,-4970.223,-3226.6055
+S35_36,https://www.gmrt.org/services/GridServer?west=90.895&east=93.095&south=-36.0&north=-35.0&format=geotiff&resolution=med&layer=topo,42801877b475e496f6b52bbcc836317e95d38b5a6d96ce43279e14cfded08a54,True,560,1003,-4635.2847,-2705.14
+S36_37,https://www.gmrt.org/services/GridServer?west=89.527&east=91.727&south=-37.0&north=-36.0&format=geotiff&resolution=med&layer=topo,ffcd1b144f17b8d0fb8f6774075b7777d64bf1dfc24bf52e415f8fed38ab4ef0,True,568,1003,-4325.105,-2767.1855
+S37_38,https://www.gmrt.org/services/GridServer?west=88.01&east=90.21&south=-38.0&north=-37.0&format=geotiff&resolution=med&layer=topo,75c98eef7ff294a4d248b01f04018c409355a85d00e8a0e433062feab002ee0d,True,576,1004,-4376.7124,-2847.7368
+S38_39,https://www.gmrt.org/services/GridServer?west=86.313&east=88.513&south=-39.0&north=-38.0&format=geotiff&resolution=med&layer=topo,a07ee96eed7dbac32bfea43763829a46d513d811d22676e4df62a76fd18c69aa,True,583,1003,-4289.8794,-2210.657

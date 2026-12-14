@@ -1,0 +1,14 @@
+__pycache__/
+*.zip
+*.part
+*.tmp
+*.log
+.cache/
+tmp/
+preview_*.png
+preview_*.jpg
+/research/
+/caption-tracks.geojson
+/phase2/*
+/phase3/*
+/phase4/replay_*.npz

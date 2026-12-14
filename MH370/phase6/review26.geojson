@@ -1,0 +1,449 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sonar review examples, no claim of aircraft",
+ "attribution": "Based on Geoscience Australia Phase 2. Governments of Australia, Malaysia and the People’s Republic of China (2018), CC BY 4.0. Analysis of review points.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.5563632,
+     -38.5172519
+    ]
+   },
+   "properties": {
+    "id": "I0010",
+    "label": "I0010   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 1，最低比值 2.53，外围覆盖下限 59%。距 2 万英尺第七弧 33.0 海里，1 km 内海底高差约 119 m。不可解释为物体种类或定位概率。",
+    "rank": 1,
+    "score": 2.5313454
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.9867032,
+     -37.8911712
+    ]
+   },
+   "properties": {
+    "id": "I0015",
+    "label": "I0015   /   2 号沉船已知位置附近",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 2，最低比值 2.42，外围覆盖下限 96%。距 2 万英尺第七弧 14.4 海里，1 km 内海底高差约 74 m。不可解释为物体种类或定位概率。",
+    "rank": 2,
+    "score": 2.4164565
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.9224277,
+     -35.1510366
+    ]
+   },
+   "properties": {
+    "id": "I0002",
+    "label": "I0002   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 3，最低比值 2.30，外围覆盖下限 82%。距 2 万英尺第七弧 9.1 海里，1 km 内海底高差约 186 m。不可解释为物体种类或定位概率。",
+    "rank": 3,
+    "score": 2.299552
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.3924895,
+     -35.8097747
+    ]
+   },
+   "properties": {
+    "id": "I0034",
+    "label": "I0034   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 4，最低比值 2.01，外围覆盖下限 93%。距 2 万英尺第七弧 20.8 海里，1 km 内海底高差约 76 m。不可解释为物体种类或定位概率。",
+    "rank": 4,
+    "score": 2.0050099
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.2355652,
+     -38.5608565
+    ]
+   },
+   "properties": {
+    "id": "I0007",
+    "label": "I0007   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 5，最低比值 1.97，外围覆盖下限 59%。距 2 万英尺第七弧 26.4 海里，1 km 内海底高差约 118 m。不可解释为物体种类或定位概率。",
+    "rank": 5,
+    "score": 1.9652675
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.2782779,
+     -38.7059463
+    ]
+   },
+   "properties": {
+    "id": "I0032",
+    "label": "I0032   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 6，最低比值 1.94，外围覆盖下限 91%。距 2 万英尺第七弧 8.2 海里，1 km 内海底高差约 137 m。不可解释为物体种类或定位概率。",
+    "rank": 6,
+    "score": 1.9350358
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.3333629,
+     -36.8297297
+    ]
+   },
+   "properties": {
+    "id": "I0011",
+    "label": "I0011   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 7，最低比值 1.92，外围覆盖下限 61%。距 2 万英尺第七弧 3.1 海里，1 km 内海底高差约 170 m。不可解释为物体种类或定位概率。",
+    "rank": 7,
+    "score": 1.9157376
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.4833947,
+     -38.6436041
+    ]
+   },
+   "properties": {
+    "id": "I0016",
+    "label": "I0016   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 8，最低比值 1.89，外围覆盖下限 94%。距 2 万英尺第七弧 10.5 海里，1 km 内海底高差约 185 m。不可解释为物体种类或定位概率。",
+    "rank": 8,
+    "score": 1.8855729
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.2892284,
+     -35.5053132
+    ]
+   },
+   "properties": {
+    "id": "I0025",
+    "label": "I0025   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 9，最低比值 1.86，外围覆盖下限 93%。距 2 万英尺第七弧 3.9 海里，1 km 内海底高差约 110 m。不可解释为物体种类或定位概率。",
+    "rank": 9,
+    "score": 1.8620796
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.0605977,
+     -39.3932876
+    ]
+   },
+   "properties": {
+    "id": "I0030",
+    "label": "I0030   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 10，最低比值 1.86，外围覆盖下限 56%。距 2 万英尺第七弧 37.1 海里，1 km 内海底高差约 257 m。不可解释为物体种类或定位概率。",
+    "rank": 10,
+    "score": 1.8620681
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.6311924,
+     -37.8189645
+    ]
+   },
+   "properties": {
+    "id": "I0008",
+    "label": "I0008   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 11，最低比值 1.83，外围覆盖下限 100%。距 2 万英尺第七弧 1.0 海里，1 km 内海底高差约 319 m。不可解释为物体种类或定位概率。",
+    "rank": 11,
+    "score": 1.8267924
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.708332,
+     -38.7547293
+    ]
+   },
+   "properties": {
+    "id": "I0042",
+    "label": "I0042   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 12，最低比值 1.80，外围覆盖下限 92%。距 2 万英尺第七弧 21.9 海里，1 km 内海底高差约 122 m。不可解释为物体种类或定位概率。",
+    "rank": 12,
+    "score": 1.7984786
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.8482376,
+     -35.4573908
+    ]
+   },
+   "properties": {
+    "id": "I0071",
+    "label": "I0071   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 13，最低比值 1.69，外围覆盖下限 63%。距 2 万英尺第七弧 12.6 海里，1 km 内海底高差约 74 m。不可解释为物体种类或定位概率。",
+    "rank": 13,
+    "score": 1.6936287
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.9219437,
+     -37.7481981
+    ]
+   },
+   "properties": {
+    "id": "I0026",
+    "label": "I0026   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 14，最低比值 1.69，外围覆盖下限 67%。距 2 万英尺第七弧 5.7 海里，1 km 内海底高差约 59 m。不可解释为物体种类或定位概率。",
+    "rank": 14,
+    "score": 1.6907309
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.1750685,
+     -38.0315766
+    ]
+   },
+   "properties": {
+    "id": "I0079",
+    "label": "I0079   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 15，最低比值 1.67，外围覆盖下限 62%。距 2 万英尺第七弧 1.2 海里，1 km 内海底高差约 209 m。不可解释为物体种类或定位概率。",
+    "rank": 15,
+    "score": 1.6730559
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.3464441,
+     -36.1496846
+    ]
+   },
+   "properties": {
+    "id": "I0024",
+    "label": "I0024   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 16，最低比值 1.62，外围覆盖下限 74%。距 2 万英尺第七弧 2.7 海里，1 km 内海底高差约 121 m。不可解释为物体种类或定位概率。",
+    "rank": 16,
+    "score": 1.6191194
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.7542494,
+     -37.6439184
+    ]
+   },
+   "properties": {
+    "id": "I0043",
+    "label": "I0043   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 17，最低比值 1.60，外围覆盖下限 100%。距 2 万英尺第七弧 4.1 海里，1 km 内海底高差约 301 m。不可解释为物体种类或定位概率。",
+    "rank": 17,
+    "score": 1.59724
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     89.8524765,
+     -37.1463507
+    ]
+   },
+   "properties": {
+    "id": "I0059",
+    "label": "I0059   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 18，最低比值 1.59，外围覆盖下限 56%。距 2 万英尺第七弧 3.7 海里，1 km 内海底高差约 208 m。不可解释为物体种类或定位概率。",
+    "rank": 18,
+    "score": 1.5941641
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.5487955,
+     -34.9710817
+    ]
+   },
+   "properties": {
+    "id": "I0041",
+    "label": "I0041   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 19，最低比值 1.58，外围覆盖下限 53%。距 2 万英尺第七弧 11.3 海里，1 km 内海底高差约 84 m。不可解释为物体种类或定位概率。",
+    "rank": 19,
+    "score": 1.5842067
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.3691898,
+     -39.1828391
+    ]
+   },
+   "properties": {
+    "id": "I0100",
+    "label": "I0100   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 20，最低比值 1.58，外围覆盖下限 61%。距 2 万英尺第七弧 34.4 海里，1 km 内海底高差约 235 m。不可解释为物体种类或定位概率。",
+    "rank": 20,
+    "score": 1.5816048
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.9052948,
+     -37.6948202
+    ]
+   },
+   "properties": {
+    "id": "I0099",
+    "label": "I0099   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 21，最低比值 1.57，外围覆盖下限 89%。距 2 万英尺第七弧 2.6 海里，1 km 内海底高差约 131 m。不可解释为物体种类或定位概率。",
+    "rank": 21,
+    "score": 1.5728716
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.9123,
+     -38.7331078
+    ]
+   },
+   "properties": {
+    "id": "I0101",
+    "label": "I0101   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 22，最低比值 1.57，外围覆盖下限 58%。距 2 万英尺第七弧 26.3 海里，1 km 内海底高差约 303 m。不可解释为物体种类或定位概率。",
+    "rank": 22,
+    "score": 1.5653366
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.6371025,
+     -39.0250908
+    ]
+   },
+   "properties": {
+    "id": "I0110",
+    "label": "I0110   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 23，最低比值 1.57，外围覆盖下限 94%。距 2 万英尺第七弧 33.5 海里，1 km 内海底高差约 104 m。不可解释为物体种类或定位概率。",
+    "rank": 23,
+    "score": 1.5652187
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.8333304,
+     -38.6330178
+    ]
+   },
+   "properties": {
+    "id": "I0080",
+    "label": "I0080   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 24，最低比值 1.54，外围覆盖下限 73%。距 2 万英尺第七弧 19.2 海里，1 km 内海底高差约 250 m。不可解释为物体种类或定位概率。",
+    "rank": 24,
+    "score": 1.5381503
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.9049493,
+     -35.1908112
+    ]
+   },
+   "properties": {
+    "id": "I0044",
+    "label": "I0044   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 25，最低比值 1.53，外围覆盖下限 99%。距 2 万英尺第七弧 10.3 海里，1 km 内海底高差约 127 m。不可解释为物体种类或定位概率。",
+    "rank": 25,
+    "score": 1.5286708
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.3767776,
+     -35.4914421
+    ]
+   },
+   "properties": {
+    "id": "I0121",
+    "label": "I0121   /   成因未定",
+    "description": "公开 AUV 和深拖展示拼图的局部强点。指标排名 26，最低比值 1.51，外围覆盖下限 95%。距 2 万英尺第七弧 6.1 海里，1 km 内海底高差约 278 m。不可解释为物体种类或定位概率。",
+    "rank": 26,
+    "score": 1.512054
+   }
+  }
+ ]
+}

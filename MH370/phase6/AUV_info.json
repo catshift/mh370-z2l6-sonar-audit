@@ -1,0 +1,25 @@
+{
+  "name": "AUV",
+  "epsg": 4326,
+  "width": 185000,
+  "height": 152585,
+  "dtype": "uint8",
+  "xstep": 5.562870000000014e-05,
+  "ystep": 4.495209999999999e-05,
+  "west": 86.01957061754999,
+  "south": -39.667090068250005,
+  "east": 96.31088011755001,
+  "north": -32.808073889750005,
+  "declared_nodata": null,
+  "used_blank": [
+    0
+  ],
+  "total_tiles": 108238,
+  "blank_identical": 103061,
+  "extra_zero_blocks": 0,
+  "zeros_surrounded_in_block": 422,
+  "nonempty_tiles": 5177,
+  "valid": 656172924,
+  "area_km2": 16170.48191557209,
+  "area_non256_km2": null
+}

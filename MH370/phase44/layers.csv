@@ -1,0 +1,3 @@
+id,url,status,length,type,last,sha256,resolved
+org0,https://www.arcgis.com/sharing/rest/search?q=orgid%3ArUSNqhFNeFnLs98e&num=100&f=json,200,157731,application/json;charset=utf-8,,9b2c3648c7d2a78abf63ade3311a652257243fcc8feb3e1fa74905e1e7cd4cec,https://www.arcgis.com/sharing/rest/search?q=orgid%3ArUSNqhFNeFnLs98e&num=100&f=json
+org1,https://www.arcgis.com/sharing/rest/community/groups?q=orgid%3ArUSNqhFNeFnLs98e&num=100&f=json,200,1066,application/json;charset=utf-8,,e0cf97242445e18ba50da9fed08b32564367f3159cb8507ab13f72bdcd796299,https://www.arcgis.com/sharing/rest/community/groups?q=orgid%3ArUSNqhFNeFnLs98e&num=100&f=json

@@ -1,0 +1,7 @@
+source,sha
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/u_component_of_wind/1000888.0.0.0,094cf9d25b9bf40f96c9b5915ccc52d22a03dce2fc973ae668a53313b2d6ea4c
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/u_component_of_wind/1000889.0.0.0,699ca7b404539ec7f5eb19d4c8ca2944c8abd0395abafdc97957a8ba3602921d
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/v_component_of_wind/1000888.0.0.0,080aa8347b2ab26d0a976c73b69335d4aeeb76d5486fee54479b591358be0299
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/v_component_of_wind/1000889.0.0.0,2360bf83c7ce7813bb129a339648ddfb444e87cc0d8614065485937af866b4dc
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/temperature/1000888.0.0.0,8266ac291865c1f6bfe0cd4940ba27e12c75be400008231210c291d02862636d
+https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/temperature/1000889.0.0.0,7cd4e7b0f51a468ff2834d2921834ee04ea2fd4f5fd62d8b49c4e7f93932adea

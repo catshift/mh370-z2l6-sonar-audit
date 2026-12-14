@@ -1,0 +1,5 @@
+day,station,net,loc,x,y,fs,file,bytes,sha256,url
+0308,COCO,II,10,96.8349,-12.1901,40,COCO_0308.mseed,741376,e5b46662bcc08a0b9932bd9ae953c8a099cfaf245ab5cfdd32c119b528b1112f,https://service.earthscope.org/fdsnws/dataselect/1/query?net=II&sta=COCO&loc=10&cha=BHZ&starttime=2014-03-08T00%3A00%3A00&endtime=2014-03-08T02%3A20%3A00
+0308,DGAR,II,10,72.4525,-7.4121,40,DGAR_0308.mseed,741376,f7b61594b8af21f1247edb49123c94d1782e4c460d51530e9151e700b4ad72aa,https://service.earthscope.org/fdsnws/dataselect/1/query?net=II&sta=DGAR&loc=10&cha=BHZ&starttime=2014-03-08T00%3A00%3A00&endtime=2014-03-08T02%3A20%3A00
+0308,AIS,G,00,77.5692,-37.7964,20,AIS_0308.mseed,373760,7efac020b39672cfecb644e105ccb56ad8da2876e22a6e4e1fc44267db1577c3,https://service.earthscope.org/fdsnws/dataselect/1/query?net=G&sta=AIS&loc=00&cha=BHZ&starttime=2014-03-08T00%3A00%3A00&endtime=2014-03-08T02%3A20%3A00
+0308,NWAO,IU,10,117.239,-32.9277,40,NWAO_0308.mseed,550400,b39691180a6e8aa1bb3acd76998679ea5c55858350c4379d70468b07770b82b7,https://service.earthscope.org/fdsnws/dataselect/1/query?net=IU&sta=NWAO&loc=10&cha=BHZ&starttime=2014-03-08T00%3A00%3A00&endtime=2014-03-08T02%3A20%3A00

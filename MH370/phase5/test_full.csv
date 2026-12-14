@@ -1,0 +1,2 @@
+phase,n,vel_max_ms,step3day_max_deg,thread_exact,split_exact,cross_islands,coast_resolutions,walk_n,walk_std_x,walk_std_y,expected_std_m
+full,2500,3.3306690738754696e-16,2.842170943040401e-14,True,True,4,3,80000,7182.6581984562,7216.744963981912,7200.0

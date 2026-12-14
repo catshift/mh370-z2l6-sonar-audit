@@ -1,0 +1,6 @@
+{
+  "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/u_component_of_wind/1000890.0.0.0",
+  "sha256": "f7d2d5c09a75f670f50de748249fb1fe74f49d7625ae0275b507042e0657259f",
+  "values": 621075,
+  "exact": true
+}

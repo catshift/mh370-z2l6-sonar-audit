@@ -1,0 +1,12 @@
+entry_id,platform_id,url,year,gmrt_version_number,west,east,south,north
+BMRG06MV,Melville,http://www.marine-geo.org/tools/search/entry.php?id=BMRG06MV,1996,1.0,77.039331,115.720074,-43.083421,-21.444723
+IN2016_V01,Investigator,https://www.marine-geo.org/tools/entry/IN2016_V01,2016,4.4.1,71.355894,143.566369,-54.177460,-32.545666
+IN2023_V01,Investigator,https://www.marine-geo.org/tools/entry/IN2023_V01,2023,4.4.1,64.025472,146.017420,-65.892644,-32.091113
+KNOX03RR,Roger Revelle,http://www.marine-geo.org/tools/search/entry.php?id=KNOX03RR,2007,3.5,81.846269,161.075482,-65.810793,-28.314894
+NBP0406,Nathaniel B. Palmer,http://www.marine-geo.org/tools/search/entry.php?id=NBP0406,2004,1.0,27.657763,166.577471,-48.499120,-32.499996
+RR1202,Roger Revelle,http://www.marine-geo.org/tools/search/entry.php?id=RR1202,2012,4.2.1,31.305245,115.394741,-59.999265,-30.046878
+RR1510,Roger Revelle,http://www.marine-geo.org/tools/search/entry.php?id=RR1510,2015,3.9,83.359623,178.731767,-39.422609,3.453297
+RR1603,Roger Revelle,http://www.marine-geo.org/tools/search/entry.php?id=RR1603,2016,4.3.1,76.439879,115.009101,-66.602281,-28.317482
+TN377,Thomas G. Thompson,http://www.marine-geo.org/tools/search/entry.php?id=TN377,2020,4.2,60.283730,136.239112,-41.307310,-22.785064
+TN430,Thomas G. Thompson,https://www.marine-geo.org/tools/entry/TN430,2024,4.5.1,76.439961,115.754503,-67.114135,-28.318166
+WEST10MV,Melville,http://www.marine-geo.org/tools/search/entry.php?id=WEST10MV,1995,1.0,87.906178,147.523908,-50.386453,-35.114142

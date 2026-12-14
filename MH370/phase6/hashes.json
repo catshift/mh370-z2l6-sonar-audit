@@ -1,0 +1,82 @@
+[
+  {
+    "key": "AUV",
+    "local": "AUV.tif",
+    "name": "Autonomous_Underwater_Vehicle_Side_Scan_Sonar_2015-2017_5m_Unknown_cog.tif",
+    "size": 754670429,
+    "sha256": "6c55163137c03da934b8cd9eaba8864058db876aa48533e5012fb39d60f27374",
+    "crc32": "91cf428f",
+    "archive": "Autonomous Underwater Vehicle Side Scan Sonar 2015-2017 5m.zip",
+    "inner_zip_sha256": "92e0bb7ee2d32ace945fdba60e83cd33a41a33e03e11c1e13949377a222342bf"
+  },
+  {
+    "key": "AUV",
+    "local": "AUV.txt",
+    "name": "metadata.txt",
+    "size": 46,
+    "sha256": "0306dfb718654d706ccc6aa0f36c8e8d36cebdbe1d915bb7cfb73e4f64267baa",
+    "crc32": "9f4591ed",
+    "archive": "Autonomous Underwater Vehicle Side Scan Sonar 2015-2017 5m.zip",
+    "inner_zip_sha256": "92e0bb7ee2d32ace945fdba60e83cd33a41a33e03e11c1e13949377a222342bf"
+  },
+  {
+    "key": "DHJ",
+    "local": "DHJ.tif",
+    "name": "DHJ_Synthetic_Aperture_Sonar_2016_5m_Unknown_cog.tif",
+    "size": 201587406,
+    "sha256": "3a2aca95b084cb0960a5126247d2f0c23673930b8c4f7a76a48098e815a85055",
+    "crc32": "c8c63120",
+    "archive": "DHJ Synthetic Aperture Sonar 2016 5m.zip",
+    "inner_zip_sha256": "1ad009ddb60cc687c0a515ae7879888b3f4df732081d39c3e73f0ff8de3a6286"
+  },
+  {
+    "key": "DHJ",
+    "local": "DHJ.txt",
+    "name": "metadata.txt",
+    "size": 46,
+    "sha256": "0306dfb718654d706ccc6aa0f36c8e8d36cebdbe1d915bb7cfb73e4f64267baa",
+    "crc32": "9f4591ed",
+    "archive": "DHJ Synthetic Aperture Sonar 2016 5m.zip",
+    "inner_zip_sha256": "1ad009ddb60cc687c0a515ae7879888b3f4df732081d39c3e73f0ff8de3a6286"
+  },
+  {
+    "key": "Go",
+    "local": "Go.tif",
+    "name": "GoPhoenix_Synthetic_Aperture_Sonar_2014-2015_5m_Unknown_cog.tif",
+    "size": 676278423,
+    "sha256": "2d645bb83c4608d721b708b2a96093286c006ccf9219b2a43d307afe9b2858f1",
+    "crc32": "5b04960f",
+    "archive": "GoPhoenix Synthetic Aperture Sonar 2014-2015 5m.zip",
+    "inner_zip_sha256": "0d4eb3a572c7e335f358f5564293185c7f652f3f6d364e4a89eb730dcc837647"
+  },
+  {
+    "key": "Go",
+    "local": "Go.txt",
+    "name": "metadata.txt",
+    "size": 46,
+    "sha256": "0306dfb718654d706ccc6aa0f36c8e8d36cebdbe1d915bb7cfb73e4f64267baa",
+    "crc32": "9f4591ed",
+    "archive": "GoPhoenix Synthetic Aperture Sonar 2014-2015 5m.zip",
+    "inner_zip_sha256": "0d4eb3a572c7e335f358f5564293185c7f652f3f6d364e4a89eb730dcc837647"
+  },
+  {
+    "key": "Tow",
+    "local": "Tow.tif",
+    "name": "Deep_Tow_Side_Scan_Sonar_2014-2016_5m_Unknown_cog.tif",
+    "size": 4234643341,
+    "sha256": "0a7c1589208fb059a9a4e09fdaf671a930c2fec04929f752da55cc5c51218754",
+    "crc32": "58399dde",
+    "archive": "Deep Tow Side Scan Sonar 2014-2016 5m.zip",
+    "inner_zip_sha256": "e9debef501c921afe77e001acd1d9024d26ce6dd2e51bc199a1babda8f582991"
+  },
+  {
+    "key": "Tow",
+    "local": "Tow.txt",
+    "name": "metadata.txt",
+    "size": 46,
+    "sha256": "0306dfb718654d706ccc6aa0f36c8e8d36cebdbe1d915bb7cfb73e4f64267baa",
+    "crc32": "9f4591ed",
+    "archive": "Deep Tow Side Scan Sonar 2014-2016 5m.zip",
+    "inner_zip_sha256": "e9debef501c921afe77e001acd1d9024d26ce6dd2e51bc199a1babda8f582991"
+  }
+]

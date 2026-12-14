@@ -1,0 +1,7 @@
+name,source,sha,n
+air,https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/air.2014.nc.ascii?air[262:1:263][1:1:9][33:1:36][40:1:42],4d30d2643ab3dbf8fa9a6007c20a8c88c10e232e4641c21e6731d0aab138ac48,3055
+t,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/temperature/1000888.0.0.0,23ade0f51f80338764f75ee23839f92b56945f4f942ed49f68a1fea3efa0989c,3105
+u,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/u_component_of_wind/1000888.0.0.0,bc8d9a65eb12dff0666ef3a7ed1349cf0d0f95fd1cb8768523957caa2aa573e4,3105
+uwnd,https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/uwnd.2014.nc.ascii?uwnd[262:1:263][1:1:9][33:1:36][40:1:42],83c772ff45f551b74374bdc7e5d72334ab607f328d954da16c2e7e0b9ba2d7fe,3721
+v,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/v_component_of_wind/1000888.0.0.0,dd690ad64884231b0dbd420aa28de105284ebe9f4e489a29d0ba7daf79a97a15,3105
+vwnd,https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/vwnd.2014.nc.ascii?vwnd[262:1:263][1:1:9][33:1:36][40:1:42],25ff7346377d7664cbe7dae75d7b85becd46213bcc730914255309f5f8ec172a,3777

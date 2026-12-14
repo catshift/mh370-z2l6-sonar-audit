@@ -1,0 +1,5 @@
+{
+  "url": "https://data-cbr.csiro.au/thredds/ncss/grid/catch_all/CMAR_CAWCR-Wave_archive/CAWCR_Wave_Hindcast_aggregate/gridded/ww3.glob_24m.201403.nc?var=phs0,ptp0,plp0,pdir0,pspr0,pws0,phs1,ptp1,plp1,pdir1,pspr1,pws1,phs2,ptp2,plp2,pdir2,pspr2,pws2,phs3,ptp3,plp3,pdir3,pspr3,pws3,mssx,mssy&horizStride=1&timeStride=1&north=-33&south=-37&west=88&east=94&time_start=2014-03-23T00:00:00Z&time_end=2014-03-23T23:00:00Z&accept=netcdf4",
+  "size": 257782,
+  "sha256": "36f203f53ccff8c2256be487e3724f624180b466ee363b9c65a883f501a0a423"
+}

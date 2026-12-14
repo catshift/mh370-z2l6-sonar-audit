@@ -1,0 +1,5 @@
+id,url,status,length,type,last,sha256,resolved
+case,https://millardr.github.io/abyssal/mh370-case-study.html,200,173849,text/html; charset=utf-8,"Tue, 24 Nov 2026 22:28:06 GMT",6472a97b4b163444b1319aa232a453acbd0b778023d412683784a9945645fc61,https://millardr.github.io/abyssal/mh370-case-study.html
+project,https://millardr.github.io/abyssal/,200,45872,text/html; charset=utf-8,"Tue, 24 Nov 2026 22:28:06 GMT",0e25f39b0636370fbb44f95258c0745e0883d2a5e6623eb00e91656e9811d314,https://millardr.github.io/abyssal/
+repo,https://api.github.com/repos/millardr/abyssal,404,118,application/json; charset=utf-8,,4f50e254a719a6b1b06b529bdaa08980e4acf0878aad0090cba7771f6ebdf0b9,https://api.github.com/repos/millardr/abyssal
+case_archive,https://web.archive.org/cdx/search/cdx?url=millardr.github.io/abyssal/mh370-case-study.html&filter=statuscode:200&output=json,200,3,application/json,,37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570,https://web.archive.org/cdx/search/cdx?url=millardr.github.io/abyssal/mh370-case-study.html&filter=statuscode:200&output=json

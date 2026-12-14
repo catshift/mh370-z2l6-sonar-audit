@@ -1,0 +1,29 @@
+id,ref,lon,lat,label,url,width,height
+image_01_1,FE0005_Rev2_ROV,89.6588158966,-37.1631616416,Oil drum ,https://mh370-storymap.ausseabed.gov.au/FE005_barrel.jpg,1525,757
+image_01_2,FE0005_Rev2_ROV,89.6588158966,-37.1631616416,Sidescan location,https://mh370-storymap.ausseabed.gov.au/OilDrum_FE005_SSS.PNG,882,672
+image_02_1,FE0019_FS0055_FS0057_1R_AUV_DJ-008,89.3849749487,-37.6720071451,Ship-related debris (Source: ACFR),https://mh370-storymap.ausseabed.gov.au/shipwreck1.jpg,3275,1681
+image_02_2,FE0019_FS0055_FS0057_1R_AUV_DJ-008,89.3849749487,-37.6720071451,Sidescan location,https://mh370-storymap.ausseabed.gov.au/SHIPWRECK1_SSS.PNG,1085,706
+image_02_3,FE0019_FS0055_FS0057_1R_AUV_DJ-008,89.3849749487,-37.6720071451,Anchor,https://mh370-storymap.ausseabed.gov.au/FE0019_anchor.jpg,970,692
+image_03_1,FE0090_ROV,90.1558545874,-37.4944628143,Steel cable,https://mh370-storymap.ausseabed.gov.au/FE090_cables2.jpg,1513,611
+image_03_2,FE0090_ROV,90.1558545874,-37.4944628143,Sidescan location,https://mh370-storymap.ausseabed.gov.au/Cable_FE0090_SSS.PNG,967,688
+image_04_1,FD0292_ROV,91.2370725735,-36.016279932,Geological formation,https://mh370-storymap.ausseabed.gov.au/Geology1_FD0292.PNG,1238,788
+image_04_2,FD0292_ROV,91.2370725735,-36.016279932,Sidescan location,https://mh370-storymap.ausseabed.gov.au/Geology1_FD0292_SSS.PNG,471,445
+image_05_1,HH0009_2R_AUV2_ROV,88.9869708076,-37.891387036,Shipwreck,https://mh370-storymap.ausseabed.gov.au/HH0009_shipwreck.jpg,981,1045
+image_05_2,HH0009_2R_AUV2_ROV,88.9869708076,-37.891387036,Sidescan location,https://mh370-storymap.ausseabed.gov.au/SHIPWRECK2_SSS.PNG,1062,710
+image_05_3,HH0009_2R_AUV2_ROV,88.9869708076,-37.891387036,Ship-related debris,https://mh370-storymap.ausseabed.gov.au/HH0009_shipwreck_piping.png,1010,562
+image_06_1,FE0133_2R_AUV2_ROV,89.3498051687,-37.0024552627,Shipwreck,https://mh370-storymap.ausseabed.gov.au/Shipwreck3.png,1270,799
+image_06_2,FE0133_2R_AUV2_ROV,89.3498051687,-37.0024552627,Sidescan location,https://mh370-storymap.ausseabed.gov.au/SHIPWRECK3_SSS.PNG,751,569
+image_06_3,FE0133_2R_AUV2_ROV,89.3498051687,-37.0024552627,Ship-related debris,https://mh370-storymap.ausseabed.gov.au/Shipwreck3_FE0133_Debris1.jpg,1899,715
+image_07_1,FE0152_ROV,92.3311052999,-35.553217559,Shipwreck,https://mh370-storymap.ausseabed.gov.au/Shipwreck4.png,948,469
+image_07_2,FE0152_ROV,92.3311052999,-35.553217559,Sidescan location (i),https://mh370-storymap.ausseabed.gov.au/SHIPWRECK4_SSS.PNG,722,524
+image_07_3,FE0152_ROV,92.3311052999,-35.553217559,Sidescan location (ii),https://mh370-storymap.ausseabed.gov.au/FE0152_sidescan.jpg,1158,834
+image_08_1,FE0162_ROV,90.3659850781,-36.159822213,Geological formation,https://mh370-storymap.ausseabed.gov.au/Geology2_FE0162.PNG,1247,794
+image_08_2,FE0162_ROV,90.3659850781,-36.159822213,Sidescan location,https://mh370-storymap.ausseabed.gov.au/Geology2_FE0162_SSS.PNG,443,457
+image_09_1,HH0030_ROV,87.5300506328,-38.9430707787,Geological formation,https://mh370-storymap.ausseabed.gov.au/Geology3_HH0030.jpg,1517,763
+image_09_2,HH0030_ROV,87.5300506328,-38.9430707787,Sidescan location,https://mh370-storymap.ausseabed.gov.au/Geology3_HH0030_SSS.PNG,513,483
+image_10_1,GP-012_FS0042_FS0043_FS0044_3R_AUV,95.4106615399,-32.9375417001,Sidescan location (i),https://mh370-storymap.ausseabed.gov.au/Geology4_GP012_HF_SSS.PNG,704,465
+image_10_2,GP-012_FS0042_FS0043_FS0044_3R_AUV,95.4106615399,-32.9375417001,Sidescan location (ii),https://mh370-storymap.ausseabed.gov.au/Geology4_GP012_SAS.PNG,782,564
+image_11_1,FS0056_1R_AUV,92.6938187108,-35.2700219063,Geological formation (mosaic),https://mh370-storymap.ausseabed.gov.au/Geology5_FS0056_mosaic.png,1365,1030
+image_11_2,FS0056_1R_AUV,92.6938187108,-35.2700219063,Sidescan location,https://mh370-storymap.ausseabed.gov.au/Geology5_FS0056_SSS.png,2998,2320
+image_12_1,FD0319_ROV,89.5432292327,-36.8661521943,Whale bone,https://mh370-storymap.ausseabed.gov.au/FD0319_whalebeak_lab.JPG,5184,3456
+image_12_2,FD0319_ROV,89.5432292327,-36.8661521943,Acquiring the whale bone,https://mh370-storymap.ausseabed.gov.au/FD0319_whalebeak_insitu_1.jpg,492,344

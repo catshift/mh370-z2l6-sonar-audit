@@ -1,0 +1,5 @@
+key,rel_hour,utc,source,bytes_read,calls,source_size,sha256_le_float32,vmin,vmax
+u,-2,2014-03-07T16:00:00,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/u_component_of_wind/1000888.0.0.0,22867958,16,117947304,e1778212e61420dee557289b9a6e8311d1f2a7794b62b5862749342b6fb6ba33,-29.576372146606445,58.248680114746094
+v,-2,2014-03-07T16:00:00,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/v_component_of_wind/1000888.0.0.0,23459775,16,121856496,c69a9f8124f5e5fd04307263085e4fe26d35a82ba19439aedd23e67e7ee5615b,-42.12776565551758,38.979698181152344
+t,-2,2014-03-07T16:00:00,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/temperature/1000888.0.0.0,16109018,16,85428814,63a93185601d1dae2a694714e59d4cf01d006b706b5055ef01bee2cb621baa1e,202.7278594970703,310.13140869140625
+z,-2,2014-03-07T16:00:00,https://storage.googleapis.com/gcp-public-data-arco-era5/ar/full_37-1h-0p25deg-chunk-1.zarr-v3/geopotential/1000888.0.0.0,15889174,16,80579426,59657850aa79636cb6a057cd29abb8548458f811cbb6e99fa50bc6158f063702,-267.732421875,139978.234375

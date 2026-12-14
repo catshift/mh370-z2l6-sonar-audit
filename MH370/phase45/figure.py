@@ -1,0 +1,55 @@
+"""A single-vessel exclusion, plus the satellite-pass time check."""
+from reception import *
+sys.path.insert(0,str(HERE.parent))
+from figstyle import *
+from matplotlib.patches import Circle
+def main():
+    p=fixes();b,c=p.iloc[1:3].itertuples()
+    f=start('43 – 45','苏门答腊以西   /   2014 年 3 月 7 日    UTC',
+        '最近一艘有记录的渔船，能解释 18:55 的亮点吗？',
+        '按逐日 AIS 记录反推，它在约 8 分钟后出现在 76 公里外。卫星过境支持这个时间范围，其他船只仍可能存在。',h=8.5)
+    left=axes(f,[.075,.235,.38,.42],grid='both')
+    x0,y0=94.12879,5.36613
+    def xy(x,y):return ((x-x0)*110.82,(y-y0)*110.59)
+    tx,ty=xy(c.x,c.y)
+    gx,gy=xy(93.765288,5.738883)
+    left.set_xlim(-94,68);left.set_ylim(-20,92);left.set_aspect('equal',adjustable='box')
+    left.set_xticks([-80,-40,0,40]);left.set_yticks([0,20,40,60,80])
+    left.set_xlabel('距亮点的东西距离（公里，东为正）',fontproperties=font(10),color=muted,labelpad=8)
+    left.set_ylabel('向北（公里）',fontproperties=font(10),color=muted,labelpad=7)
+    left.plot([tx,0],[ty,0],ls='--',lw=1.4,color=muted)
+    t=1-(c.mid-pd.Timestamp('2014-03-07 18:55:37.18')).total_seconds()/c.sec
+    bx,by=xy(b.x,b.y)
+    left.plot([bx,tx],[by,ty],color=teal,lw=1.6,alpha=.55)
+    left.annotate('',xy=(tx+12,ty+2.36),xytext=(tx+37,ty+7.25),arrowprops=dict(arrowstyle='->',lw=1.8,color=teal))
+    left.scatter([0],[0],s=115,c=rust,edgecolor='white',lw=1.3,zorder=4)
+    left.scatter([tx],[ty],c=teal,s=85,marker='s',edgecolor='white',lw=1.3,zorder=4)
+    left.scatter([gx],[gy],c=muted,s=50,marker='o',edgecolor='white',lw=1.2,zorder=3)
+    left.add_patch(Circle((tx,ty),radius=6.4,color=teal,alpha=.17,lw=0))
+    left.add_patch(Circle((0,0),radius=5,color=rust,alpha=.13,lw=0))
+    label(left,tx-5,ty+10,'19:02:46 – 19:04:30',11,teal,True,ha='left')
+    label(left,-82,ty-1,'渔船格',10,teal,True)
+    label(left,gx-5,gy-1,'另一亮点',10,muted,ha='right')
+    label(left,-13,32,'76.3 km',12,ink,True)
+    label(left,6,-3,'目标亮点',11,rust,True)
+    label(left,6,-11,'18:55:37',10,rust)
+    note(f,.076,.716,'01    单艘渔船与海面亮点',14,ink,True)
+    note(f,.537,.716,'02    推算时刻与接收卫星的视野',14,ink,True)
+    ax=axes(f,[.543,.255,.383,.382],grid='y')
+    q=pd.read_csv(HERE/'angles.csv')
+    v=q[['V1','V2','FM39']].max(axis=1).values
+    idx=np.arange(len(v))
+    ax.axhline(0,color=ink,lw=1.1)
+    ax.bar(idx,v,width=.65,color=[rust if j==2 else teal if y>=0 else '#a7b8be' for j,y in enumerate(v)],zorder=4)
+    ax.set_ylim(-82,91);ax.set_yticks([-60,-30,0,30,60,90]);ax.set_yticklabels([f'{i}°' for i in [-60,-30,0,30,60,90]])
+    ax.set_xlim(-.8,23.8)
+    for i in [.5,2.5,6.5,15.5]:ax.axvline(i,color='#bccdd4',lw=.8,ls=':')
+    ax.set_xticks([0,1.5,4.5,11,19.5]);ax.set_xticklabels(['6','7','8','9','10'])
+    ax.set_xlabel('3 月日期，每根柱对应一个定位格，等距排布',fontproperties=font(10),color=muted,labelpad=8)
+    label(ax,2.7,75,'72.9°',10,rust,True)
+    label(ax,22.8,73,'最高仰角',10,muted,ha='right')
+    label(ax,22.8,-71,'低于地平线',10,muted,ha='right')
+    note(f,.075,.112,'累计时长连续、以 UTC 分日且航速不超过 18 节时，两个网格表给出相同秒数。时钟再偏一小时，经过目标仍至少需约 33 节。',10.5,muted)
+    note(f,.075,.066,'资料   Global Fishing Watch v3  ·  World Bank / NOAA  ·  IAU CPS SatChecker / Space-Track      |      仅作非商业研究    轨道相容无法确认实际接收',9.6,muted)
+    save(f,HERE/'ship_time')
+if __name__=='__main__':main()

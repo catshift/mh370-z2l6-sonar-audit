@@ -1,0 +1,79 @@
+key,path,size,sha256
+17,._mh370-piloted-maneuver-escape-2026,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/._FREEZE.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/FREEZE.md,3859,9529d2bf87975680477edfb8a8c6cf0944c33963b1f16c26cc949e52fdff07ab
+17,mh370-piloted-maneuver-escape-2026/._REFEREE_R2.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/REFEREE_R2.md,3486,267f4037223a71b9056c2b358f2480073f30c42dfe2a7f9a80248c6188357ab4
+17,mh370-piloted-maneuver-escape-2026/._pytest.ini,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/pytest.ini,42,b160d82f7811555051f8966d8e02750a985227c1d022208c784e606946f2eada
+17,mh370-piloted-maneuver-escape-2026/._LICENSE,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/LICENSE,916,243269f5baf63941b798755c9d3a050e575b267fc386549f2b3a51123212b58d
+17,mh370-piloted-maneuver-escape-2026/._GRIEF.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/GRIEF.md,6083,094f19e4278bc58efb6dfbd66df0604ac09183641526a8bcc78070e58730eea8
+17,mh370-piloted-maneuver-escape-2026/._CITATION.cff,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/CITATION.cff,2318,53ed1650f70abc19d135e4704034475caf0e34bb1953d3e1e12597942f3329e0
+17,mh370-piloted-maneuver-escape-2026/._pyproject.toml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/pyproject.toml,656,87772480c56a6b5becbdbe62bc7a1e44d460ccba21049c99f3c376046ea52cfe
+17,mh370-piloted-maneuver-escape-2026/._ASSUMPTIONS.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/ASSUMPTIONS.md,3843,f19f3c4c14a7803f4ff5a15b3aea4c16ecc38c825cba468a9035e53692008991
+17,mh370-piloted-maneuver-escape-2026/._STATUS.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/STATUS.md,1823,159031ed94b6cb1e9f50e2c8c5a946795d8e81164b5b9d623d466600ca6bad4f
+17,mh370-piloted-maneuver-escape-2026/._tests,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/._README.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/README.md,6852,0f9949216b0f3d216545683d0632f730be8d0079ab4c264450424d3a9214c1e2
+17,mh370-piloted-maneuver-escape-2026/._results,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/._RESULTS.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/RESULTS.md,7964,35e1dc2ec311b5a35591bccdb4024debe63a884020f15d58f6037bf48be2818c
+17,mh370-piloted-maneuver-escape-2026/._.gitignore,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/.gitignore,76,1dc0e3d8741cc8c4132928ae56e9c48bc456345f3f273a661a23cc3308f67c0e
+17,mh370-piloted-maneuver-escape-2026/._figures,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/._data,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/._LAUNCH_FACTS.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/LAUNCH_FACTS.md,3383,7455ed7d844e5ea96a494d30ae5bc7dcd4719d1a8244e80650c7a0bcdcf5fbcc
+17,mh370-piloted-maneuver-escape-2026/._REFEREE_R1.md,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/REFEREE_R1.md,9904,84adec849c13d8c9065372cd594aad0610d2a5597fd41b5f034afffaf94cce32
+17,mh370-piloted-maneuver-escape-2026/._src,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/._controls.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/controls.py,10738,ca3e6f59a0774ccf43bd216eee24bffd48bebfb3a036ae85cb359bfaab1253da
+17,mh370-piloted-maneuver-escape-2026/src/._engines.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/engines.py,21630,ea05e7b2462c6c190a68c3990918450327d19c9edf660d64c600ac7b8c6c9960
+17,mh370-piloted-maneuver-escape-2026/src/._plot_escape_map.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/plot_escape_map.py,6692,c2db4131cfdf8cac96c78b86f01fe4cce73a9d7d193f3a0ee4432ad40ff0b6a0
+17,mh370-piloted-maneuver-escape-2026/src/._physics.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/physics.py,14340,5bdac72b4464f9154b5b25aa1747281c80407b8a4658c8c2b08c970178348f8e
+17,mh370-piloted-maneuver-escape-2026/src/._search_runner.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/search_runner.py,13439,f81861ea48da4aea6e227a91ab872cbce0163fbb089f65ae8d58b0412aa0eaf1
+17,mh370-piloted-maneuver-escape-2026/src/._search_mask.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/search_mask.py,11269,9b7b9f18765954e490b9b42655628dd62ffed1e9ef970f12ff20c8d8d7582ea1
+17,mh370-piloted-maneuver-escape-2026/src/._grief_stress.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/src/grief_stress.py,4950,3000f269f88d41801bb09d7d0816b0a9e0630d7e74d65e170fce561e65d0526f
+17,mh370-piloted-maneuver-escape-2026/data/._raw,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/._igrf14coeffs.txt,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/igrf14coeffs.txt,42411,8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c
+17,mh370-piloted-maneuver-escape-2026/data/raw/._search_areas,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/._ncep_r2_20140307_08.npz,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/ncep_r2_20140307_08.npz,71586,bc944d63c8fe73de877c1d608a80f0dd721e2c49359916d3777ca1bf3e9a4c6a
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._ARMADA 78 06 - MH370-CAPTION.net.kml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/ARMADA 78 06 - MH370-CAPTION.net.kml,139935,52f733ade07c90553136a63ac47ce330c3ee8b3a0da8081fa61137ff5da4c8f6
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._Search-areas.kmz_.zip,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/Search-areas.kmz_.zip,210605,946167093c4fadfe3fdbbf2d4c00794b16407092c316c7f0aef9ffb0ffdb3969
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._ARMADA 86 05 - Phase 3 - MH370-CAPTION.net.kml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/ARMADA 86 05 - Phase 3 - MH370-CAPTION.net.kml,198306,c4d37a71cd2486cded31b141c681430cc4780324041baf4d3d67e72be16e095a
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._tracking_MH370-CAPTION.net.kml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/tracking_MH370-CAPTION.net.kml,242936,8687b57a611553783a5272f38febbc08c71165ce6c13953df1a1c820b5c66e3e
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._ARMADA 78 06 - Phase 1 - MH370-CAPTION.net.kml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/ARMADA 78 06 - Phase 1 - MH370-CAPTION.net.kml,101149,7a66966c07d74fb612bc20bb074082f053adece828c404da57a36c58292c6217
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/._ARMADA 78 06 - Phase 2 - MH370-CAPTION.net.kml,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/data/raw/search_areas/ARMADA 78 06 - Phase 2 - MH370-CAPTION.net.kml,139936,79c1d89869a6988e8bf8165a0433d4642e53909a17d071b616d8da608c1d53d0
+17,mh370-piloted-maneuver-escape-2026/figures/._fig1_piloted_escape_map.png,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/figures/fig1_piloted_escape_map.png,613121,6fae72d9adbb6169ce21fe71980f37741ea23208cf70bbad03bf64c2dd1fd468
+17,mh370-piloted-maneuver-escape-2026/results/._viable_endpoints.npz,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/results/viable_endpoints.npz,668214,db9bd447f79f4286583660dc70bd22e548f576d69be93ea64f7c56b2366aed83
+17,mh370-piloted-maneuver-escape-2026/results/._grief_stress.json,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/results/grief_stress.json,2809,4f727b5a6999263efe1589b29b3bbfd9a63e8ad7f2b940b2e697babacfb35f49
+17,mh370-piloted-maneuver-escape-2026/results/._controls_summary.json,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/results/controls_summary.json,706,13162dda7306920338764c04324d32b61b4945aa681000ff7a027a96ea7e076a
+17,mh370-piloted-maneuver-escape-2026/results/._unblinded_search_results.json,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/results/unblinded_search_results.json,11540,fdf2e12a843445d847cc1d077cb12ffc3c38ae13c907530fe0f049fdf946a75c
+17,mh370-piloted-maneuver-escape-2026/tests/._test_regression.py,163,cae916163bc843153a49a148eecba4f0db4634c909d9a6736a86164b4c525da5
+17,mh370-piloted-maneuver-escape-2026/tests/test_regression.py,7969,ca781d1a73b86dc890254de6048878bf27f4c560993ac14fa490ec0342849aa3

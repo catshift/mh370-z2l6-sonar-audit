@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>MH370 · 南印度洋证据图集</title>
+<link rel="stylesheet" href="screen.css">
+<script defer src="vendor/d3-array.min.js"></script>
+<script defer src="vendor/d3-geo.min.js"></script>
+<script defer src="data.js"></script>
+<script defer src="map.js"></script>
+</head>
+<body>
+<header><div><div class="eyebrow">MH370 &nbsp; / &nbsp; 南印度洋 &nbsp; + &nbsp; 2014 — 2026</div>
+<h1>第七弧沿线的海底资料</h1></div>
+<p>点号标记需要核对的资料，均未识别出飞机。<br>图示范围不包含近年水下作业的实测覆盖。</p></header>
+<main>
+<section id="work">
+<nav aria-label="地图视野">
+<button data-view="wide" aria-pressed="true">全段</button><button data-view="north">提案图</button><button data-view="south">南侧试验段</button><button data-view="near">所选位置</button>
+</nav>
+<div class="frame" id="frame">
+<canvas id="chart" role="img" aria-label="第七弧、海底地形和历史搜寻资料。通过位置菜单可选择各标记，操作图层开关可以比较范围。"></canvas>
+<div class="controls"><button id="inc" aria-label="放大">＋</button><button id="dec" aria-label="缩小">−</button></div>
+<span id="north">↑ 北</span>
+<div id="legend"></div>
+</div>
+<div class="readout"><span id="cursor">鼠标滚轮缩放，拖动平移</span><span>墨卡托投影 &nbsp;·&nbsp; 坐标 WGS84</span></div>
+<div class="layers">
+<fieldset><legend>通信与模型</legend>
+<label><input id="ga" type="checkbox" checked><i class="line ga"></i>GA 第七弧</label>
+<label><input id="alt" type="checkbox"><i class="line alt"></i>重算的时延弧</label>
+<select id="h" aria-label="时延弧计算高度"><option value="lon_20000">20,000 英尺</option><option value="lon_40000">40,000 英尺</option><option value="lon_0">海平面</option></select>
+</fieldset>
+<fieldset><legend>历史影像与示意图</legend>
+<label><input id="cover" type="checkbox" checked><i class="solid cover"></i>2014–17 四图并集</label>
+<label><input id="trace" type="checkbox" checked><i class="solid trace"></i>2018 周报描图</label>
+<label><input id="blue" type="checkbox"><i class="line blue"></i>2024 图中的旧边界</label>
+<label><input id="proposal" type="checkbox"><i class="line proposal"></i>2024 提案与 A、B 线</label>
+</fieldset>
+<fieldset><legend>待查位置与算例</legend>
+<label><input id="gaps" type="checkbox" checked><i class="dot"></i>57 处图像空白</label>
+<label><input id="refs" type="checkbox"><i class="diamond"></i>9 个比较位置</label>
+<label><input id="slower" type="checkbox"><i class="dot slow"></i>减半且四向仍空白</label>
+<label><input id="faster" type="checkbox"><i class="dot fast"></i>下降率不减且空白</label>
+</fieldset>
+</div>
+<p class="guide" id="explain">底色为海底地形。大图按约 250 米合并像素，不能分辨所有小块空白。历史边界来自示意图，误差可达数公里。</p>
+</section>
+<aside>
+<div class="eyebrow" id="flag">位置核验</div>
+<div class="row"><select id="site" aria-label="选择位置"></select><button id="prev" aria-label="上一个位置">‹</button><button id="next" aria-label="下一个位置">›</button></div>
+<div id="coord" aria-live="polite"></div>
+<figure id="cutout">
+<button id="open" aria-label="放大查看这块声呐图"><canvas id="tile" width="401" height="401" role="img" aria-label="周围声呐拼图。蓝黑色为缺图，灰度已按窗口拉伸。"></canvas></button>
+<figcaption id="sensor"></figcaption>
+</figure>
+<div id="fact"></div>
+<p id="comment"></p>
+<details id="physics" open><summary>模型换个假设会怎样</summary>
+<p>与所选位置最近的模拟入水点，相距多少公里？</p>
+<div id="bars"></div>
+<p id="angle"></p>
+<p class="quiet">从 00:11 之前及该轮的通信拟合，按原分数 ≤ 10、末次误差 ≤ 1 个尺度筛查。这里选了很多组合中最小的距离。数值小也不能定位。</p>
+</details>
+</aside>
+</main>
+<footer><span>地形来自 NOAA ETOPO 2022。澳大利亚、马来西亚、中国政府与 Geoscience Australia，2018，CC BY 4.0。2018 周报描图由 Frederik Lilani 提供。已裁切、重投影并重新配色。</span><nav><a href="README.md">资料说明</a><a href="../RESEARCH.md">研究总览</a><a href="../phase17/REPORT.md">模拟方法</a></nav></footer>
+<dialog id="large"><div class="row"><b id="diagtitle"></b><button id="close" aria-label="关闭放大图">关闭</button></div><canvas id="expanded" width="401" height="401" role="img" aria-label="所选位置的声呐局部图"></canvas><p>十字中心是图像空白中的核验点。蓝黑处缺少有效展示像素。每幅图的灰度单独调整。</p></dialog>
+<noscript>离线交互需要启用浏览器 JavaScript。地图图层与图像均在项目内。</noscript>
+</body></html>

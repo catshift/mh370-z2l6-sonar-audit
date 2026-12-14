@@ -1,0 +1,7 @@
+id,url,status,length,type,last,sha256,resolved,error
+tlelist,https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main/data?expand=true,200.0,48589.0,application/json; charset=utf-8,,eb1cb9c1eb8313111690e4ac2c9c5c4f508204712f9fbfb61c0f41c2e55f81cc,https://huggingface.co/api/datasets/juliensimon/space-track-tle-history/tree/main/data?expand=true,
+tledoc,https://huggingface.co/datasets/juliensimon/space-track-tle-history/raw/main/README.md,401.0,145.0,text/plain; charset=utf-8,,729693d7d1aabfbfd2e7b95691350ca238a11e42f7220e2adb46e7b3fb40c25c,https://huggingface.co/datasets/juliensimon/space-track-tle-history/raw/main/README.md,
+hf,https://huggingface.co/api/datasets/juliensimon/space-track-tle-history,200.0,4660.0,application/json; charset=utf-8,,9d385154ba4b4afb6a7df1e2ceaf273e6daaf4522d06ff05d04217dd3eb870fc,https://huggingface.co/api/datasets/juliensimon/space-track-tle-history,
+qt,https://quaternion.live/,,,,,,,"ConnectTimeout(MaxRetryError(""HTTPSConnectionPool(host='quaternion.live', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConne"
+amsat,https://www.amsat.org/tle/historical/2014keps/,200.0,20097.0,text/html;charset=UTF-8,,3685039ede8321e2858613e3f225db4d235f8f6f1b44bd88ae317b5705284d92,https://www.amsat.org/tle/historical/2014keps/,
+satcat,https://celestrak.org/pub/satcat.csv,200.0,6827963.0,application/octet-stream,"Sun, 13 Dec 2026 20:36:09 GMT",84fdc90a3dc3efc863ce241111534f40ed8a63599ca8285dfeb4d045dba6005c,https://celestrak.org/pub/satcat.csv,

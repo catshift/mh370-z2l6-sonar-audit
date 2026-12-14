@@ -1,0 +1,6 @@
+name,n,bytes,original_bytes,full_prefix,repaired,first_repaired,pages,images,same,xref
+zh2,2,805924,867122,False,False,False,3,11,4,8 9 10 11
+zh11,11,895804,875106,False,False,False,3,10,10,18 19 29 30 31 32 33 36 37 38
+zh12,12,1048576,1048576,False,True,True,3,15,11,18 19 31 34 35 39 40 42 43 44 45
+full12,12,1165787,1048576,True,False,True,3,15,15,18 19 31 32 33 34 35 38 39 40 41 42 43 44 45
+complete12,12,1080815,1048576,False,False,True,3,15,11,18 19 31 34 35 39 40 42 43 44 45

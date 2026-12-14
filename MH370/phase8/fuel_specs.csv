@@ -1,0 +1,27 @@
+name,method,table,interp,engine,wave,true_tas,temp,turn,motion,fuel,zfw,scale,taf,stop,step,iterations
+standard,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+table,table,hours,linear,Trent 892,False,False,0.0,True,False,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+temp_table,table,hours,linear,Trent 892,False,False,0.003,True,False,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+climb_table,table,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+range_table,table,time_range,linear,Trent 892,False,False,0.0,True,False,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+alt_table,table,hours,linear,Trent 892,False,True,0.0,True,False,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+openap,raw,hours,linear,Trent 892,False,True,0.0,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+common,global_mean,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+level,level,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+mach2,mach2,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+quadratic,quadratic,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+curve,matched,hours,pchip,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+via_range,matched,time_range,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+local_speed,matched,hours,linear,Trent 892,False,True,0.0,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+no_temp,matched,hours,linear,Trent 892,False,False,0.0,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+no_turn,matched,hours,linear,Trent 892,False,False,0.003,False,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+no_motion,matched,hours,linear,Trent 892,False,False,0.003,False,False,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+lean,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,0.98,1.0,22650.0,40.0,6
+rich,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.02,1.0,22650.0,40.0,6
+fuel_low,matched,hours,linear,Trent 892,False,False,0.003,True,True,32524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+fuel_high,matched,hours,linear,Trent 892,False,False,0.003,True,True,34524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+wave_drag,matched,hours,linear,Trent 892,True,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+other,matched,hours,linear,Trent 895,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,40.0,6
+early,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22470.0,40.0,6
+late,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22740.0,40.0,6
+grid,matched,hours,linear,Trent 892,False,False,0.003,True,True,33524.104881960004,174369.0,1.0,1.0,22650.0,15.0,9

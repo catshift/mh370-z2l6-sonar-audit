@@ -1,0 +1,4 @@
+source,sha
+https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/uwnd.2014.nc.ascii?uwnd[262:1:263][6:1:9][32:1:36][40:1:42],0659d39816f4c4428f0edf6acf1942b5b9c78de39071887a97a765fee907a0e4
+https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/vwnd.2014.nc.ascii?vwnd[262:1:263][6:1:9][32:1:36][40:1:42],f58de6f3d8a45cf8dab39de50b40edab018f81077238321e4e4496ad20c2a172
+https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/air.2014.nc.ascii?air[262:1:263][6:1:9][32:1:36][40:1:42],0d5b60f064e963097a4d601facb0d1a82c0272a8e2addfa9c3e13ea93fcb479d

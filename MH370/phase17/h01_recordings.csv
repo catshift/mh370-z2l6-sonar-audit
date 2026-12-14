@@ -1,0 +1,4 @@
+i,mode,tol,stations,n,covered,pairs,maximum,ge,controls
+1,wide,3,P,1096,0,,,,
+1,wide,3,V,1096,1096,44.0000000,1.9593580,61.0000000,91.0000000
+1,wide,3,PV,1096,0,,,,

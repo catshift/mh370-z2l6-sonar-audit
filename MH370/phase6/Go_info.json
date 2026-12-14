@@ -1,0 +1,25 @@
+{
+  "name": "Go",
+  "epsg": 4326,
+  "width": 57922,
+  "height": 57020,
+  "dtype": "uint16",
+  "xstep": 5.414364467387154e-05,
+  "ystep": 4.5080399999999976e-05,
+  "west": 92.71456678775,
+  "south": -35.2825875299,
+  "east": 95.85067497454999,
+  "north": -32.7121031219,
+  "declared_nodata": null,
+  "used_blank": [
+    0
+  ],
+  "total_tiles": 12768,
+  "blank_identical": 10276,
+  "extra_zero_blocks": 0,
+  "zeros_surrounded_in_block": 275143,
+  "nonempty_tiles": 2492,
+  "valid": 584726415,
+  "area_km2": 14623.464818288958,
+  "area_non256_km2": null
+}

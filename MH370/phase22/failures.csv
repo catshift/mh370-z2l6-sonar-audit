@@ -1,0 +1,2 @@
+delta,fail,message
+-624,ValueError,min() iterable argument is empty

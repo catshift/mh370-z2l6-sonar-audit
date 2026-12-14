@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MH370 · Go Phoenix 测线核查</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="line.js"></script>
+</head>
+<body>
+<header>
+<div class="mast">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" stroke="#5ccab9" fill="none" stroke-width="1.5"/><path d="M7 16L20 5M6 24L27 6M11 29L31 12M19 31L30 21" stroke="#5ccab9" stroke-width="1.5"/><circle cx="22" cy="18" r="4.5" fill="#ffd19e" stroke="#102f42" stroke-width="2"/></svg>
+<div><strong>MH370　/　声呐图像核查</strong><div>南印度洋　·　Go Phoenix　·　Zone 2</div></div>
+</div>
+<nav><a href="../phase82/panels.geojson" download>核心区 GeoJSON</a><a href="../phase100/within600.geojson" download>带内 GeoJSON</a><a href="../phase82/index.csv" download>坐标 CSV</a><a href="pairs.csv" download>逐对调档索引</a></nav>
+</header>
+<main>
+<div class="summary"><div><span class="kicker">2014–2015　/　公开拼图与计划线</span>
+<h1>Z2L6 沿线的六段恒值区</h1></div>
+<p>橙色为恒值核心，青色为历史计划线。勾选「带内」可比较距拟合中线 600 米内的部分。<b>这是假设相邻线有重叠时的核查范围，不能证明漏搜或发现残骸。</b></p></div>
+<div id="blocks" aria-label="按位置选择图段"></div>
+<div class="layout">
+<section class="view">
+<div class="tools"><div class="keys"><label><input type="checkbox" checked id="cores"> <span class="orange"></span> 核心区</label>
+<label><input type="checkbox" checked id="plan"> <span class="cyan"></span> 计划线</label>
+<label><input type="checkbox" id="band"> <span class="blue"></span> 带内 ±600 m</label>
+<button id="plain" type="button" aria-pressed="false">仅看原图</button></div>
+<div class="zoom"><button id="less" aria-label="缩小">−</button><button id="reset" title="重置视野">全图</button><button id="more" aria-label="放大">＋</button></div></div>
+<div id="field">
+<canvas id="plot" tabindex="0" aria-label="发布图。单击选点，拖动平移，双击放大，用下方表格或方向键选择核心。"></canvas>
+<div class="north">↑<small>N</small></div>
+<div class="scale"><span id="bar"></span><span id="units"></span></div>
+<div id="marker"></div>
+</div>
+<div class="read" id="read" aria-live="polite"></div>
+<div class="hint">单击读数，双击放大，拖动平移。左右方向键切换核心。经纬度为像元中心，行列从 0 开始。</div>
+</section>
+<aside>
+<div id="segment"></div>
+<div class="detail">
+<div class="eyebrow" id="circle">当前核心　/　保守内接圆心</div>
+<div class="spot"><h2 id="focusname"></h2><button id="locate">放大此处</button></div>
+<output id="info"></output>
+</div>
+<div class="list"><div class="eyebrow">选择核心　/　按配对编号</div>
+<div id="sites"></div></div>
+</aside>
+</div>
+<details><summary>判读限制、来源与复查顺序</summary>
+<p>每个标出的中心及其周围 9 × 9 个原图像元均为 243，且该中心没有被另三幅发布图的可见像元补足。243 不是事先知道的故障码。黑色零值和非零恒值都不能直接换算成原始探测质量。保守半径只适用于图像。六段合计 119,486 个中心，面积约 2.9973 km²。各个地点和配对号码是本地编号。</p>
+<p>底图为 Go Phoenix 合成孔径声呐 5 m 公开拼图的等值无损切片，北向上，屏幕按像元显示。读取原值不受缩放或标记影响。计划线按历史作业图红线在局部弧坐标中插值。第 4–6 段有直接图证，第 1–3 段主要依赖跨图内插。北端里程为图上估计。实际拖鱼位置、原始回波和验收结果仍待查。</p>
+<p>深蓝虚线从图像拟合中线向两侧各偏移 600 m。按相邻线间距 1,600 m、每侧名义扫宽 1,000 m 推算，蓝色部分较难由邻线补足。26 个核心在带内保留 57,446 个中心，合计 1.4421 km²。实际有效边界未知。带内模式显示裁切后的圆心和半径，原图行列始终为整块的外框。</p>
+<p>查带内面积可先看<a href="#Go-0001">第 6 段</a>和 2022 年图 3，查最大带内圆看<a href="#Go-0008">第 2 段 Go-0008</a>。保留全宽时，<a href="#full-Go-0005">第 4 段 Go-0005</a> 的内接圆最大。核对 Z2L6、Z2L4、Z2L8 的有效斜距、两侧声道、中央多波束、补测和最终验收。如有合格重复覆盖和复阅记录，可关闭对应线索。<a href="../phase100/REPORT.md">拼接证据与假设</a>　<a href="pairs.geojson" download>调档中点 GeoJSON</a></p>
+<p><a href="../phase82/REPORT.md">像元判定</a>　<a href="../phase86/REPORT.md">作业线依据</a>　<a href="../phase89/REPORT.md">航迹反证</a>　<a href="../RECORDS.md">调档清单</a>　<a href="https://mh370.radiantphysics.com/wp-content/uploads/2023/10/Contact-Investigation-Report-GP-merged.pdf#page=2" rel="noopener" target="_blank">2015 年测线图 ↗</a></p>
+</details>
+<footer>Governments of Australia, Malaysia and the People’s Republic of China, 2018 · <a href="https://www.ga.gov.au/scientific-topics/marine-and-coastal/showcase/mh370-data-release">Geoscience Australia</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　原生窗裁切、统计与标注由本项目完成。</footer>
+</main>
+<noscript>本地看图需要启用 JavaScript。坐标表和 GeoJSON 可独立使用。</noscript>
+</body></html>

@@ -1,0 +1,7 @@
+id,url,status,length,type,last,sha256,resolved
+contributors,https://www.gmrt.org/contributors/index.php,200,11351,text/html; charset=UTF-8,,9db6e9c8cb8eb1a557d5bb156c9a786389978583812505cd7dd5b26b8d9bfe5f,https://www.gmrt.org/contributors/index.php
+cruises,https://www.gmrt.org/contributors/cruises.php,200,11696,text/html; charset=UTF-8,,a964054c2ac57b053548e0b76fa5275e9586e44d3f9a6c3a78adbc2976a3bb60,https://www.gmrt.org/contributors/cruises.php
+grids,https://www.gmrt.org/contributors/grids.php,200,6482,text/html; charset=UTF-8,,7e16d3f82550d16ee987b174d64527a6446830e31e0c3be5ef8658210a957a96,https://www.gmrt.org/contributors/grids.php
+terms,https://www.gmrt.org/about/terms_of_use.php,200,6976,text/html; charset=UTF-8,,5358440289a31369af4c1367aea6fcfec5784a8f5030e53a34f822ab4f38feee,https://www.gmrt.org/about/terms_of_use.php
+Grids_list,https://www.gmrt.org/services/GmrtGrids.php,200,26295,application/json,,12f7aa683b00167efe993627e0fe8902740b38bda747fe926ff44b9f0e8862e0,https://www.gmrt.org/services/GmrtGrids.php
+Cruises_list,https://www.gmrt.org/services/GmrtCruises.php,200,1345093,application/json,,5da175ba8ceb4de9e8dd0390552fa9357e4e6e518bf16877f846ba735049c45c,https://www.gmrt.org/services/GmrtCruises.php

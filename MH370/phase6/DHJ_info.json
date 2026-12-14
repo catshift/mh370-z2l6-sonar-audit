@@ -1,0 +1,26 @@
+{
+  "name": "DHJ",
+  "epsg": 4326,
+  "width": 135439,
+  "height": 98355,
+  "dtype": "uint16",
+  "xstep": 4.9437553281674756e-05,
+  "ystep": 4.9437553281674756e-05,
+  "west": 88.68001120222388,
+  "south": -37.89964773058072,
+  "east": 95.37578398114063,
+  "north": -33.037217177561594,
+  "declared_nodata": 256.0,
+  "used_blank": [
+    0,
+    256
+  ],
+  "total_tiles": 51145,
+  "blank_identical": 43010,
+  "extra_zero_blocks": 6287,
+  "zeros_surrounded_in_block": 47842,
+  "nonempty_tiles": 808,
+  "valid": 130734950,
+  "area_km2": 3165.399858555298,
+  "area_non256_km2": 46864.09490185783
+}

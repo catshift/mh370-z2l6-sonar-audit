@@ -1,0 +1,562 @@
+{
+  "type": "FeatureCollection",
+  "name": "Go Phoenix Z2L6 approximate pair midpoints for archive lookup",
+  "attribution": "Derived from Geoscience Australia MH370 Phase 2 (2018, Governments of Australia, Malaysia and the People's Republic of China, CC BY 4.0) and historical GP work maps. See RECORDS.md.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 1,
+        "pair": 1,
+        "km_from_N_approx": 161.6,
+        "mid_lon": 94.395279,
+        "mid_lat": -33.924081,
+        "line_basis": "interpolated",
+        "abs_offset_m": 33.0,
+        "work_map": "GP-040 p83 partial",
+        "full_km2": 0.4995344,
+        "within600_km2": 0.0916019,
+        "NW": "Go-0002",
+        "NW_lon": 94.38935,
+        "NW_lat": -33.919172,
+        "NW_cells": 10008,
+        "NW_cells600": 1771,
+        "SE": "Go-0003",
+        "SE_lon": 94.401208,
+        "SE_lat": -33.92899,
+        "SE_cells": 9946,
+        "SE_cells600": 1888,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.395279,
+          -33.924081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 2,
+        "pair": 2,
+        "km_from_N_approx": 155.0,
+        "mid_lon": 94.445333,
+        "mid_lat": -33.881655,
+        "line_basis": "interpolated",
+        "abs_offset_m": 21.7,
+        "work_map": "outside both GP maps",
+        "full_km2": 0.181813,
+        "within600_km2": 0.0710069,
+        "NW": "Go-0014",
+        "NW_lon": 94.440189,
+        "NW_lat": -33.877467,
+        "NW_cells": 3758,
+        "NW_cells600": 1419,
+        "SE": "Go-0015",
+        "SE_lon": 94.450478,
+        "SE_lat": -33.885843,
+        "SE_cells": 3501,
+        "SE_cells600": 1416,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.445333,
+          -33.881655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 2,
+        "pair": 3,
+        "km_from_N_approx": 153.4,
+        "mid_lon": 94.457589,
+        "mid_lat": -33.871333,
+        "line_basis": "interpolated",
+        "abs_offset_m": 24.1,
+        "work_map": "outside both GP maps",
+        "full_km2": 0.1016009,
+        "within600_km2": 0.0410561,
+        "NW": "Go-0024",
+        "NW_lon": 94.452543,
+        "NW_lat": -33.86718,
+        "NW_cells": 2068,
+        "NW_cells600": 822,
+        "SE": "Go-0026",
+        "SE_lon": 94.462635,
+        "SE_lat": -33.875486,
+        "SE_cells": 1988,
+        "SE_cells600": 817,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.457589,
+          -33.871333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 2,
+        "pair": 4,
+        "km_from_N_approx": 152.1,
+        "mid_lon": 94.467791,
+        "mid_lat": -33.862766,
+        "line_basis": "interpolated",
+        "abs_offset_m": 28.1,
+        "work_map": "outside both GP maps",
+        "full_km2": 0.2977677,
+        "within600_km2": 0.1106547,
+        "NW": "Go-0008",
+        "NW_lon": 94.462607,
+        "NW_lat": -33.858479,
+        "NW_cells": 5943,
+        "NW_cells600": 2270,
+        "SE": "Go-0009",
+        "SE_lon": 94.472976,
+        "SE_lat": -33.867053,
+        "SE_cells": 5943,
+        "SE_cells600": 2147,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.467791,
+          -33.862766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 2,
+        "pair": 5,
+        "km_from_N_approx": 151.8,
+        "mid_lon": 94.469981,
+        "mid_lat": -33.860978,
+        "line_basis": "interpolated",
+        "abs_offset_m": 32.9,
+        "work_map": "outside both GP maps",
+        "full_km2": 0.0809446,
+        "within600_km2": 0.0164095,
+        "NW": "Go-0034",
+        "NW_lon": 94.464156,
+        "NW_lat": -33.856144,
+        "NW_cells": 1630,
+        "NW_cells600": 351,
+        "SE": "Go-0037",
+        "SE_lon": 94.475807,
+        "SE_lat": -33.865811,
+        "SE_cells": 1601,
+        "SE_cells600": 304,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.469981,
+          -33.860978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 3,
+        "pair": 6,
+        "km_from_N_approx": 142.1,
+        "mid_lon": 94.543122,
+        "mid_lat": -33.798883,
+        "line_basis": "interpolated",
+        "abs_offset_m": 8.6,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.0998051,
+        "within600_km2": 0.0372295,
+        "NW": "Go-0025",
+        "NW_lon": 94.53796,
+        "NW_lat": -33.794634,
+        "NW_cells": 2032,
+        "NW_cells600": 765,
+        "SE": "Go-0027",
+        "SE_lon": 94.548284,
+        "SE_lat": -33.803131,
+        "SE_cells": 1949,
+        "SE_cells600": 720,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.543122,
+          -33.798883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 3,
+        "pair": 7,
+        "km_from_N_approx": 141.8,
+        "mid_lon": 94.545361,
+        "mid_lat": -33.796919,
+        "line_basis": "interpolated",
+        "abs_offset_m": 2.9,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.111666,
+        "within600_km2": 0.0393112,
+        "NW": "Go-0021",
+        "NW_lon": 94.54009,
+        "NW_lat": -33.792582,
+        "NW_cells": 2282,
+        "NW_cells600": 792,
+        "SE": "Go-0023",
+        "SE_lon": 94.550632,
+        "SE_lat": -33.801255,
+        "SE_cells": 2172,
+        "SE_cells600": 776,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.545361,
+          -33.796919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 3,
+        "pair": 8,
+        "km_from_N_approx": 141.6,
+        "mid_lon": 94.547029,
+        "mid_lat": -33.79559,
+        "line_basis": "interpolated",
+        "abs_offset_m": 9.1,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.0806293,
+        "within600_km2": 0.0,
+        "NW": "Go-0035",
+        "NW_lon": 94.540421,
+        "NW_lat": -33.790168,
+        "NW_cells": 1616,
+        "NW_cells600": 0,
+        "SE": "Go-0036",
+        "SE_lon": 94.553637,
+        "SE_lat": -33.801011,
+        "SE_cells": 1600,
+        "SE_cells600": 0,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.547029,
+          -33.79559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 4,
+        "pair": 9,
+        "km_from_N_approx": 121.9,
+        "mid_lon": 94.69602,
+        "mid_lat": -33.669196,
+        "line_basis": "map",
+        "abs_offset_m": 3.0,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.0891569,
+        "within600_km2": 0.0,
+        "NW": "Go-0033",
+        "NW_lon": 94.689363,
+        "NW_lat": -33.663711,
+        "NW_cells": 1769,
+        "NW_cells600": 0,
+        "SE": "Go-0032",
+        "SE_lon": 94.702678,
+        "SE_lat": -33.67468,
+        "SE_cells": 1782,
+        "SE_cells600": 0,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.69602,
+          -33.669196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 4,
+        "pair": 10,
+        "km_from_N_approx": 121.6,
+        "mid_lon": 94.698113,
+        "mid_lat": -33.667409,
+        "line_basis": "map",
+        "abs_offset_m": 4.5,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.1940354,
+        "within600_km2": 0.0675659,
+        "NW": "Go-0011",
+        "NW_lon": 94.692816,
+        "NW_lat": -33.663078,
+        "NW_cells": 3957,
+        "NW_cells600": 1378,
+        "SE": "Go-0013",
+        "SE_lon": 94.703411,
+        "SE_lat": -33.67174,
+        "SE_cells": 3771,
+        "SE_cells600": 1313,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.698113,
+          -33.667409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 4,
+        "pair": 11,
+        "km_from_N_approx": 121.4,
+        "mid_lon": 94.699632,
+        "mid_lat": -33.666131,
+        "line_basis": "map",
+        "abs_offset_m": 1.9,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.0968182,
+        "within600_km2": 0.0329674,
+        "NW": "Go-0028",
+        "NW_lon": 94.694329,
+        "NW_lat": -33.661763,
+        "NW_cells": 1939,
+        "NW_cells600": 660,
+        "SE": "Go-0029",
+        "SE_lon": 94.704935,
+        "SE_lat": -33.670498,
+        "SE_cells": 1917,
+        "SE_cells600": 653,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.699632,
+          -33.666131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 4,
+        "pair": 12,
+        "km_from_N_approx": 121.2,
+        "mid_lon": 94.701729,
+        "mid_lat": -33.664331,
+        "line_basis": "map",
+        "abs_offset_m": 9.3,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.3495431,
+        "within600_km2": 0.1202974,
+        "NW": "Go-0005",
+        "NW_lon": 94.696452,
+        "NW_lat": -33.659984,
+        "NW_cells": 7489,
+        "NW_cells600": 2587,
+        "SE": "Go-0007",
+        "SE_lon": 94.707006,
+        "SE_lat": -33.668679,
+        "SE_cells": 6432,
+        "SE_cells600": 2204,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.701729,
+          -33.664331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 5,
+        "pair": 13,
+        "km_from_N_approx": 115.3,
+        "mid_lon": 94.746309,
+        "mid_lat": -33.626429,
+        "line_basis": "map",
+        "abs_offset_m": 2.2,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.125423,
+        "within600_km2": 0.125423,
+        "NW": "Go-0019",
+        "NW_lon": 94.742604,
+        "NW_lat": -33.623422,
+        "NW_cells": 2398,
+        "NW_cells600": 2398,
+        "SE": "Go-0017",
+        "SE_lon": 94.750014,
+        "SE_lat": -33.629436,
+        "SE_cells": 2595,
+        "SE_cells600": 2595,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.746309,
+          -33.626429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 5,
+        "pair": 14,
+        "km_from_N_approx": 114.6,
+        "mid_lon": 94.750978,
+        "mid_lat": -33.622478,
+        "line_basis": "map",
+        "abs_offset_m": 9.4,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.2045845,
+        "within600_km2": 0.2045845,
+        "NW": "Go-0012",
+        "NW_lon": 94.747267,
+        "NW_lat": -33.619468,
+        "NW_cells": 3791,
+        "NW_cells600": 3791,
+        "SE": "Go-0010",
+        "SE_lon": 94.75469,
+        "SE_lat": -33.625487,
+        "SE_cells": 4353,
+        "SE_cells600": 4353,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.750978,
+          -33.622478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "properties": {
+        "vessel": "Go Phoenix",
+        "plan": "Z2L6",
+        "also_check": "Z2L4 Z2L8",
+        "block": 6,
+        "pair": 15,
+        "km_from_N_approx": 107.9,
+        "mid_lon": 94.802564,
+        "mid_lat": -33.578262,
+        "line_basis": "map",
+        "abs_offset_m": 12.7,
+        "work_map": "GP-036 p74",
+        "full_km2": 0.4839731,
+        "within600_km2": 0.4839731,
+        "NW": "Go-0001",
+        "NW_lon": 94.798805,
+        "NW_lat": -33.575165,
+        "NW_cells": 10086,
+        "NW_cells600": 10086,
+        "SE": "Go-0004",
+        "SE_lon": 94.806323,
+        "SE_lat": -33.581358,
+        "SE_cells": 9170,
+        "SE_cells600": 9170,
+        "use": "archive index only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.802564,
+          -33.578262
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+url,count,sha256,bytes
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2014-01-13&endtime=2015-02-07&minlatitude=-44&maxlatitude=-20&minlongitude=82&maxlongitude=106&minmagnitude=4&maxdepth=60&eventtype=earthquake&orderby=time-asc,14,fad3c85e6e190f15b6cb7225ccf3e4fc308e26ad65da0036b8503f54e3f8a1fd,10184

@@ -1,0 +1,25 @@
+{
+  "name": "Tow",
+  "epsg": 4326,
+  "width": 195122,
+  "height": 156384,
+  "dtype": "uint8",
+  "xstep": 5.559490516719995e-05,
+  "ystep": 4.652483613880429e-05,
+  "west": 85.09011792510125,
+  "south": -40.08706161208838,
+  "east": 95.93790701113565,
+  "north": -32.81132163735761,
+  "declared_nodata": 0.0,
+  "used_blank": [
+    0
+  ],
+  "total_tiles": 116892,
+  "blank_identical": 99888,
+  "extra_zero_blocks": 0,
+  "zeros_surrounded_in_block": 20413,
+  "nonempty_tiles": 17004,
+  "valid": 4100307819,
+  "area_km2": 103973.25909694323,
+  "area_non256_km2": null
+}

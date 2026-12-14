@@ -1,0 +1,55 @@
+"""Scientific plots of independently registered geometry. See REPORT.md."""
+from overlay import *
+sys.path.insert(0,str(ROOT.parent))
+from figstyle import *
+def main():
+    f=start('12   /   地图复原','Ocean Infinity 2024 年提案图    ·    非作业实绩',
+            '用海底起伏校验示意图，沿弧偏移约七公里',
+            '左侧比较不同地理配准。右侧把复原的 2024 年边界、2018 年描图和图上的两笔黑线叠在同一张经纬网中。')
+    note(f,.073,.725,'A    原图底色与外部地形的吻合程度',14,ink,True)
+    ax=axes(f,[.083,.192,.343,.476],None)
+    z=pd.read_csv(ROOT/'terrain.csv.gz').query('field=="srtm" and sigma==.85 and region=="whole"')
+    grid=z.pivot(index='dy',columns='dx',values='r2')
+    ax.imshow(grid.values,origin='lower',extent=[-14.5,14.5,-14.5,14.5],cmap='GnBu',interpolation='nearest',aspect='equal')
+    ax.invert_yaxis()
+    ax.scatter(0,0,marker='+',s=125,c=ink,linewidths=1.9)
+    ax.scatter(5,-5,marker='o',s=60,color='white',edgecolor=ink,lw=1.5)
+    ax.set_xticks(np.arange(-10,11,5));ax.set_yticks(np.arange(-10,11,5))
+    label(ax,-1.0,1.7,'灰边拟合',10,ink,True,ha='right')
+    label(ax,4.4,-7.6,'右 5、上 5',10,'white',True,ha='center',bbox=dict(pad=2,color=ink,alpha=.86,lw=0))
+    label(ax,-16.9,0,'图像向下（像素）',10,muted,rotation=90,ha='center',va='center')
+    label(ax,0,18.0,'图像向右（像素）',10,muted,ha='center',va='center')
+    note(f,.25,.081,'颜色越深，三通道合计解释的变化越多。最大值约 14%。',10,muted,ha='center')
+    note(f,.474,.725,'B    复原位置及边线的不同用途',14,ink,True)
+    ax=axes(f,[.513,.192,.407,.476],'both')
+    def trace(g,c,lw=1.1,fill=None,alpha=1.,ls='-',zorder=2):
+        for p in sh.get_parts(g):
+            if hasattr(p,'exterior'):p=p.exterior
+            x,y=base.ll(*np.asarray(p.coords).T)
+            if fill:ax.fill(x,-np.array(y),color=fill,alpha=.35)
+            ax.plot(x,-np.array(y),color=c,lw=lw,ls=ls,alpha=alpha,zorder=zorder)
+    for k in ('NW','SE'):trace(shape(k),rust,1.15,amber)
+    trace(shape('blue'),blue,.95,'#7db8d5')
+    trace(cov('OI18'),teal,1.1,None,1,'--')
+    a=pd.read_csv(ROOT/'dashes.csv')
+    ax.scatter(a.lon,-a.lat,s=4,c=muted,alpha=.65)
+    for key in ['A','B']:
+        line=shape('slash'+key)
+        trace(line,ink,2.1)
+    label(ax,92.63,34.41,'A',11,ink,True)
+    label(ax,93.18,34.74,'B',11,ink,True)
+    for i,(x,y) in enumerate(KNOWN):ax.scatter(x,-y,s=37,marker='D'if i==0 else 'o',color=rust,edgecolor='white',lw=.75,zorder=6)
+    label(ax,93.95,34.38,'IG',10,rust,True)
+    label(ax,92.45,33.96,'西北提案',10,rust,True,ha='center')
+    label(ax,94.35,35.37,'东南提案',10,rust,True,ha='center')
+    ax.set_xlim(91.18,95.21);ax.set_ylim(36.21,33.24)
+    ax.set_xticks([92,93,94,95],['92°E','93°E','94°E','95°E'])
+    ax.set_yticks([33.5,34,34.5,35,35.5,36],[str(y)+'°S'for y in [33.5,34,34.5,35,35.5,36]])
+    ax.set_aspect(1./np.cos(np.radians(35.)))
+    note(f,.517,.121,'━   提案图中的旧区',10,blue,True)
+    note(f,.67,.121,'┄   2018 周报描图',10,teal,True)
+    note(f,.832,.121,'●   参考点',10,rust,True)
+    note(f,.719,.081,'A、B 是图上符号，宽度不代表未搜海域宽度。',10,muted,ha='center')
+    note(f,.055,.037,'来源    Ocean Infinity 2024 提案图（Iannello 转载）、GA、NOAA 托管的 SRTM15+、Frederik Lilani 描图、CSIRO、UGIB。详见本阶段说明。',10,muted)
+    save(f,ROOT/'registration')
+if __name__=='__main__':main()

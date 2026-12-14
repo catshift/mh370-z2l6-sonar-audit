@@ -1,0 +1,9 @@
+id,url,status,length,type,last,sha256,resolved
+meta,https://www.aoml.noaa.gov/phod/gdp/interpolated/meta/all.php,403,919,text/html,,28a4da203f1014b9fbdcc30fe4c4949e12286a5bb40ac9e3ca766e0dbd1cd1f2,https://www.aoml.noaa.gov/phod/gdp/interpolated/meta/all.php
+directory,https://www.aoml.noaa.gov/ftp/pub/phod/buoydata/,403,919,text/html,,017665766ffabfa67381b5c6d6ce652d0bba2dc08b6bceeb306874a3eb4be546,https://www.aoml.noaa.gov/ftp/pub/phod/buoydata/
+hourly,https://www.aoml.noaa.gov/phod/gdp/hourly_data.php,403,919,text/html,,ed40a2d29544f5ec6f275e9db822276ade640d0873861ffbab126173633571b4,https://www.aoml.noaa.gov/phod/gdp/hourly_data.php
+aws,https://noaa-oar-hourly-gdp-pds.s3.amazonaws.com/?list-type=2&delimiter=/,200,866,application/xml,,3dc47368a78d048884914d3300a4497df3dc89974c89780ca78be05db3a9eafd,https://noaa-oar-hourly-gdp-pds.s3.amazonaws.com/?list-type=2&delimiter=/
+experimental,https://noaa-oar-hourly-gdp-pds.s3.amazonaws.com/?list-type=2&delimiter=/&prefix=experimental/,200,639,application/xml,,24f89ca5f948d3855c0d367f1ab132d9255982a27fba7d7e1f9d903774121abd,https://noaa-oar-hourly-gdp-pds.s3.amazonaws.com/?list-type=2&delimiter=/&prefix=experimental/
+erddap,https://erddap.aoml.noaa.gov/hdb/erddap/info/drifter_6h/index.json,200,27751,application/json;charset=UTF-8,,0f9e21a528cb29bc4930d64bf694d14c5e7d33a1e446d944b374764f8cd03bf1,https://erddap.aoml.noaa.gov/hdb/erddap/info/drifter_6h/index.json
+hourinfo,https://erddap.aoml.noaa.gov/hdb/erddap/info/drifter_hourly/index.json,404,93,text/plain;charset=UTF-8,"Sun, 13 Dec 2026 20:28:40 GMT",328c5731615af5d339102cc8520e487b560a4fc055cda5ef4a957bbcbcc2c059,https://erddap.aoml.noaa.gov/hdb/erddap/info/drifter_hourly/index.json
+dirall,https://www.aoml.noaa.gov/ftp/pub/phod/buoydata/dirall.dat,403,919,text/html,,20dee8d439ff74c1d389475ceaa735bc7b45630faccfb967389edb59790939f2,https://www.aoml.noaa.gov/ftp/pub/phod/buoydata/dirall.dat

@@ -1,0 +1,1467 @@
+{
+    "metadata": {
+        ".zattrs": {
+            "Conventions": "CF-1.6",
+            "acknowledgement": "Lumpkin, Rick; Centurioni, Luca (2019). NOAA Global Drifter Program quality-controlled 6-hour interpolated data from ocean surface drifting buoys. [indicate subset used]. NOAA National Centers for Environmental Information. Dataset. https://doi.org/10.25921/7ntx-z961. Accessed 04 April 2024.",
+            "contributor_name": "NOAA Global Drifter Program",
+            "contributor_role": "Data Acquisition Center",
+            "date_created": "2024-04-04T13:44:01.176967",
+            "doi": "10.25921/7ntx-z961",
+            "history": "version September 2023. Metadata from dirall.dat and deplog.dat",
+            "institution": "NOAA Atlantic Oceanographic and Meteorological Laboratory",
+            "license": "freely available",
+            "metadata_link": "https://www.aoml.noaa.gov/phod/dac/dirall.html",
+            "processing_level": "Level 2 QC by GDP drifter DAC",
+            "publisher_email": "aoml.dftr@noaa.gov",
+            "publisher_name": "GDP Drifter DAC",
+            "publisher_url": "https://www.aoml.noaa.gov/phod/gdp",
+            "summary": "Global Drifter Program six-hourly data",
+            "time_coverage_end": "2023-10-18:18:00:00Z",
+            "time_coverage_start": "1979-02-15:00:00:00Z",
+            "title": "Global Drifter Program drifting buoy collection"
+        },
+        ".zgroup": {
+            "zarr_format": 2
+        },
+        "BuoyTypeManufacturer/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "BuoyTypeManufacturer/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Buoy type manufacturer",
+            "units": "-"
+        },
+        "BuoyTypeSensorArray/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "BuoyTypeSensorArray/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Buoy type sensor array",
+            "units": "-"
+        },
+        "CurrentProgram/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i4",
+            "fill_value": -1,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "CurrentProgram/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Current Program",
+            "units": "-"
+        },
+        "DeployingCountry/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DeployingCountry/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deploying country",
+            "units": "-"
+        },
+        "DeployingShip/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DeployingShip/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Name of deployment ship",
+            "units": "-"
+        },
+        "DeploymentComments/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DeploymentComments/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deployment comments",
+            "units": "-"
+        },
+        "DeploymentStatus/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DeploymentStatus/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deployment status",
+            "units": "-"
+        },
+        "DragAreaAboveDrogue/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DragAreaAboveDrogue/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Drag area above drogue.",
+            "units": "m^2"
+        },
+        "DragAreaOfDrogue/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DragAreaOfDrogue/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Drag area drogue.",
+            "units": "m^2"
+        },
+        "DragAreaRatio/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DragAreaRatio/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Drag area ratio",
+            "units": "m"
+        },
+        "DrogueBallast/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DrogueBallast/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Weight of the drogue's ballast.",
+            "units": "kg"
+        },
+        "DrogueCenterDepth/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DrogueCenterDepth/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Average depth of the drogue.",
+            "units": "m"
+        },
+        "DrogueDetectSensor/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DrogueDetectSensor/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Drogue detection sensor",
+            "units": "-"
+        },
+        "DrogueLength/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DrogueLength/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Length of drogue.",
+            "units": "m"
+        },
+        "DrogueType/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S7",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "DrogueType/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "drogue_type": "Drogue Type",
+            "units": "-"
+        },
+        "FloatDiameter/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "FloatDiameter/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Diameter of surface floater",
+            "units": "cm"
+        },
+        "ManufactureMonth/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i2",
+            "fill_value": -1,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "ManufactureMonth/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Manufacture month",
+            "units": "-"
+        },
+        "ManufactureSensorType/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "ManufactureSensorType/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Manufacture Sensor Type",
+            "units": "-"
+        },
+        "ManufactureVoltage/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i2",
+            "fill_value": -1,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "ManufactureVoltage/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Manufacture voltage",
+            "units": "V"
+        },
+        "ManufactureYear/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i2",
+            "fill_value": -1,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "ManufactureYear/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Manufacture year",
+            "units": "-"
+        },
+        "PurchaserFunding/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "PurchaserFunding/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Purchaser funding",
+            "units": "-"
+        },
+        "SensorUpgrade/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "SensorUpgrade/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Sensor upgrade",
+            "units": "-"
+        },
+        "SubsfcFloatPresence/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|i1",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "SubsfcFloatPresence/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "dtype": "bool",
+            "long_name": "Subsurface Float Presence",
+            "units": "-"
+        },
+        "Transmissions/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S20",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "Transmissions/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Transmissions",
+            "units": "-"
+        },
+        "WMO/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "WMO/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "World Meteorological Organization buoy identification number",
+            "units": "-"
+        },
+        "deploy_date/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "deploy_date/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deployment date and time",
+            "units": "seconds since 1970-01-01 00:00:00"
+        },
+        "deploy_lat/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "deploy_lat/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deployment latitude",
+            "units": "degrees_north"
+        },
+        "deploy_lon/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "deploy_lon/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Deployment longitude",
+            "units": "degrees_east"
+        },
+        "drogue_lost_date/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "drogue_lost_date/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Date and time of drogue loss",
+            "units": "seconds since 1970-01-01 00:00:00"
+        },
+        "drogue_status/.zarray": {
+            "chunks": [
+                727117
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|i1",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "drogue_status/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "dtype": "bool",
+            "flag_meanings": "drogued, undrogued",
+            "flag_values": "1,0",
+            "long_name": "Status indicating the presence of the drogue",
+            "units": "-"
+        },
+        "end_date/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "end_date/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "End date and time",
+            "units": "seconds since 1970-01-01 00:00:00"
+        },
+        "end_lat/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "end_lat/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "End longitude",
+            "units": "degrees_east"
+        },
+        "end_lon/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "end_lon/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "End latitude",
+            "units": "degrees_north"
+        },
+        "err_lat/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "err_lat/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "95% confidence interval in latitude",
+            "units": "degrees_north"
+        },
+        "err_lon/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "err_lon/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "95% confidence interval in longitude",
+            "units": "degrees_east"
+        },
+        "err_temp/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "err_temp/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "comments": "Estimated one standard error of near-surface sea water temperature estimate from drifting buoy measurements",
+            "coordinates": "time",
+            "long_name": "Standard uncertainty of fitted sea water temperature",
+            "units": "Kelvin"
+        },
+        "expno/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "expno/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Experiment number",
+            "units": "-"
+        },
+        "id/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i8",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "id/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "long_name": "Global Drifter Program Buoy ID",
+            "units": "-"
+        },
+        "lat/.zarray": {
+            "chunks": [
+                181780
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f8",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "lat/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "Latitude",
+            "units": "degrees_north"
+        },
+        "location_type/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|i1",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "location_type/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "comments": "0 (Argos), 1 (GPS)",
+            "coordinates": "id",
+            "dtype": "bool",
+            "long_name": "Satellite-based location system",
+            "units": "-"
+        },
+        "lon/.zarray": {
+            "chunks": [
+                181780
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f8",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "lon/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "Longitude",
+            "units": "degrees_east"
+        },
+        "rowsize/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<i4",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "rowsize/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Number of observations per trajectory",
+            "sample_dimension": "obs",
+            "units": "-"
+        },
+        "start_date/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "start_date/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "history": "From directory file dirall.dat",
+            "long_name": "First good date and time derived by DAC quality control",
+            "units": "seconds since 1970-01-01 00:00:00 UTC"
+        },
+        "start_lat/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "start_lat/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "history": "From directory file dirall.dat",
+            "long_name": "First good latitude derived by DAC quality control",
+            "units": "degrees_north"
+        },
+        "start_lon/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "start_lon/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "history": "From directory file dirall.dat",
+            "long_name": "First good longitude derived by DAC quality control",
+            "units": "degrees_east"
+        },
+        "temp/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "temp/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "comments": "Estimated near-surface sea water temperature from drifting buoy measurements. It is the sum of the fitted near-surface non-diurnal sea water temperature and fitted diurnal sea water temperature anomaly. Discrepancies may occur because of rounding.",
+            "coordinates": "time",
+            "long_name": "Fitted sea water temperature",
+            "units": "Kelvin"
+        },
+        "time/.zarray": {
+            "chunks": [
+                181780
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f8",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "time/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "long_name": "Time",
+            "units": "seconds since 1970-01-01 00:00:00"
+        },
+        "typebuoy/.zarray": {
+            "chunks": [
+                13824
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|S10",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "typebuoy/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "coordinates": "id",
+            "long_name": "Buoy type (see https://www.aoml.noaa.gov/phod/dac/dirall.html)",
+            "units": "-"
+        },
+        "typedeath/.zarray": {
+            "chunks": [
+                27647
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "|i1",
+            "fill_value": null,
+            "filters": null,
+            "order": "C",
+            "shape": [
+                27647
+            ],
+            "zarr_format": 2
+        },
+        "typedeath/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "traj"
+            ],
+            "comments": "0 (buoy still alive), 1 (buoy ran aground), 2 (picked up by vessel), 3 (stop transmitting), 4 (sporadic transmissions), 5 (bad batteries), 6 (inactive status)",
+            "coordinates": "id",
+            "long_name": "Type of death",
+            "units": "-"
+        },
+        "ve/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "ve/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "Eastward velocity",
+            "units": "m/s"
+        },
+        "vn/.zarray": {
+            "chunks": [
+                363559
+            ],
+            "compressor": {
+                "blocksize": 0,
+                "clevel": 5,
+                "cname": "lz4",
+                "id": "blosc",
+                "shuffle": 1
+            },
+            "dtype": "<f4",
+            "fill_value": "NaN",
+            "filters": null,
+            "order": "C",
+            "shape": [
+                46535470
+            ],
+            "zarr_format": 2
+        },
+        "vn/.zattrs": {
+            "_ARRAY_DIMENSIONS": [
+                "obs"
+            ],
+            "coordinates": "time",
+            "long_name": "Northward velocity",
+            "units": "m/s"
+        }
+    },
+    "zarr_consolidated_format": 1
+}

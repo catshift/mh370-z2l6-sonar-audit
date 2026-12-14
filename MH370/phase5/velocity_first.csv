@@ -1,0 +1,3 @@
+section,status,n,buoys,rms_truth,rms_current,rms_wind012,rms_stokes,rms_wind010,rms_half,wind_pct,wind_angle,stokes_factor,stokes_angle,wave_wind_rms_ratio,wave_wind_alignment
+early,0,126482,183,0.419352,0.311513,0.292933,0.297113,0.293614,0.301152,1.242324,-5.989011,1.062307,-5.569381,1.033442,0.922857
+early,1,99842,211,0.392424,0.293594,0.316606,0.313449,0.310462,0.300163,0.237657,-136.932543,0.249165,-146.833478,1.060462,0.926031
